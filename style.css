@@ -71,3 +71,57 @@ body {
     padding: 12px;
     margin-top: 30px;
 }
+.navbar a.active {
+    color: orange;
+}
+
+.page-header {
+    background-image: url("gym.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+.page-header h1 {
+    font-size: 38px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 18px;
+    margin: 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background-color: #eeeeee;
+    padding: 15px;
+    border-top: 4px solid orange;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: black;
+    color: white;
+    text-align: left;
+}
+td, th {
+    border: 1px solid #999999;
+    padding: 10px;
+}
