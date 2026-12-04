@@ -12,7 +12,7 @@ body {
 
 .brand {
     color: orange;
-    font-size: 22px;
+    font-size: 1.375rem;
     font-weight: bold;
     margin-right: 25px;
 }
@@ -38,12 +38,12 @@ body {
 }
 
 .hero h1 {
-    font-size: 45px;
+    font-size: 2.8rem;
     margin-bottom: 10px;
 }
 
 .hero p {
-    font-size: 18px;
+    font-size: 1.125rem;
 }
 
 .section {
@@ -85,20 +85,24 @@ body {
 }
 
 .page-header h1 {
-    font-size: 38px;
+    font-size: 2.375rem;
     margin-top: 0;
     margin-bottom: 10px;
 }
 
 .page-header p {
-    font-size: 18px;
+    font-size: 1.125rem;
     margin: 0;
 }
 
-.grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
+.card {
+    float: left;
+    width: 30%;
+    margin: 1.5%;
+    box-sizing: border-box;
+    background-color: #eeeeee;
+    padding: 15px;
+    border-top: 4px solid orange;
 }
 
 .card {
@@ -124,4 +128,13 @@ th {
 td, th {
     border: 1px solid #999999;
     padding: 10px;
+}
+.exercise-img {
+    float: right;
+    width: 200px;
+    margin-left: 20px;
+}
+
+.tips-box {
+    overflow: hidden;
 }
